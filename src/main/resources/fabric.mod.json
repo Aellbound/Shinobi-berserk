@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "berserk_shinobi",
+	"version": "${version}",
+	"name": "Berserk Shinobi",
+	"description": "Mode Human dan Berserk. Di mode Berserk kamu bisa Mist Raven, tembus tembok, bikin portal, dan Mortal Draw ala Sekiro.",
+	"authors": [
+		"Berserk Shinobi"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.berserkshinobi.BerserkShinobi"
+		],
+		"client": [
+			"com.berserkshinobi.client.BerserkShinobiClient"
+		]
+	},
+	"mixins": [
+		"berserk_shinobi.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
