@@ -47,7 +47,6 @@ public class BerserkShinobiClient implements ClientModInitializer {
 	private static KeyMapping register(String name, int key, KeyMapping.Category category) {
 		return KeyMappingHelper.registerKeyMapping(new KeyMapping(
 			"key." + BerserkShinobi.MOD_ID + "." + name,
-			InputConstants.Type.KEYSYM,
 			key,
 			category
 		));
